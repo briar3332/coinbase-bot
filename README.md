@@ -1,0 +1,2 @@
+# coinbase-bot
+coinbase bot
